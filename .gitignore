@@ -1,0 +1,30 @@
+## .NET / C# gitignore
+
+# Build outputs
+bin/
+obj/
+
+# User-specific files
+*.user
+*.suo
+.vs/
+
+# Environment secrets — NEVER commit real .env files
+.env
+
+# EF Core migration snapshots are committed; skip the designer files generated at runtime
+# (leave this commented unless you have a specific reason)
+# **/Migrations/*.Designer.cs
+
+# Rider / JetBrains
+.idea/
+
+# VS Code
+.vscode/
+!.vscode/extensions.json
+
+# macOS
+.DS_Store
+
+# Windows
+Thumbs.db
